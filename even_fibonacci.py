@@ -4,3 +4,13 @@
 num1 = 1
 num2 = 2
 sum_even = 0
+# Even Fibonacci Numbers
+
+num1 = 1
+num2 = 2
+sum_even = 0
+
+while num1 <= 4000000:
+    next_num = num1 + num2
+    num1 = num2
+    num2 = next_num
